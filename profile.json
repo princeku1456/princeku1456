@@ -1,0 +1,25 @@
+{
+  "username": "princeku1456",
+  "name": "Prince",
+  "accent": "#d7ff3c",
+  "roles": ["Student", "Web Developer", "Open Source"],
+  "chips": ["@princeku1456", "Kanpur"],
+  "headlines": [
+    "Building web apps and study tools in JavaScript & React.",
+    "Exploring data analysis, mapping, and LaTeX notes.",
+    "23 public repositories and counting."
+  ],
+  "about": "Student from Kanpur building web applications with JavaScript and React, interactive data visualizations, and structured study notes in LaTeX.",
+  "now": "working on UPSC_MCQ and interactive data projects.",
+  "links": [
+    {"kind": "github", "label": "GitHub", "handle": "@princeku1456", "url": "https://github.com/princeku1456"}
+  ],
+  "work_subtitle": "recent repositories",
+  "projects": [
+    {"repo": "UPSC_MCQ", "description": "UPSC MCQ practice application built with JavaScript.", "language": "JavaScript", "language_color": "#f1e05a"},
+    {"repo": "nfhs_atlas", "description": "NFHS atlas project built with JavaScript.", "language": "JavaScript", "language_color": "#f1e05a"},
+    {"repo": "agriculture_analysis", "description": "Agriculture analysis project built with JavaScript.", "language": "JavaScript", "language_color": "#f1e05a"},
+    {"repo": "modern_history", "description": "Modern history study notes written in TeX.", "language": "TeX", "language_color": "#3D6117"}
+  ],
+  "tools": ["js", "react", "html", "css", "py", "latex", "git", "github", "vscode"]
+}
